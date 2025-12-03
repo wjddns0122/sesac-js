@@ -1,0 +1,16 @@
+{
+    "type": "module",
+    "name": "9.project",
+    "version": "1.0.0",
+    "main": "crm_user.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "keywords": [],
+    "description": "",
+    "dependencies": {
+        "uuid": "^13.0.0"
+    }
+}

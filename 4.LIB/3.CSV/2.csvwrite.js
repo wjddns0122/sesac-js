@@ -11,7 +11,7 @@ const csvWriter = createCsvWriter({
  
 const records = [
     {name: '홍길동', age:22, gender:"남", birthdate: "2000-01-01"},
-    {name: '이길동', age:232, gender:"남", birthdate: "2010-01-01"},
+    {name: '이길동', age:22, gender:"남", birthdate: "2010-01-01"},
     {name: '김길동', age:22, gender:"여", birthdate: "2020-01-01"},
     {name: '박길동', age:22, gender:"남", birthdate: "2030-01-01"}
 ];
