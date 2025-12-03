@@ -1,1 +1,4 @@
+# 맥북이면 무시
 .DS_Store
+
+node_modules/
